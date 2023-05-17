@@ -10,9 +10,9 @@ Welcome to the "How to Play" guide for "Das Spiel des Lebens" - Android Edition.
 
 1. **Launch the App:** Tap on the "Das Spiel des Lebens" app icon on your Android device to launch the game.
 
-2. **Select Players:** Choose the number of players for the game. You can choose to play against AI opponents or with friends locally.
+2. **Host or join Game:** Choose Host game to host a game locally or join a game locally.
 
-3. **Start the Game:** After selecting the players, press "Start" to begin the game.
+3. **Start the Game:** After selecting the method, press "Start" to begin the game.
 
 ## Gameplay
 
